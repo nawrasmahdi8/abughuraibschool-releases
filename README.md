@@ -1,2 +1,6 @@
-# abughuraibschool-releases
-Public APK release distribution channel for Abu Ghuraib School Android App (no source code).
+# تطبيق إعدادية أبي غريب للبنين — قناة التحديثات الرسمية (APK)
+
+هذا المستودع العام مخصّص حصراً لتوزيع حزم التحديث الرسمية (**APK**) لتطبيق الأندرويد الخاص بإعدادية أبي غريب للبنين.
+
+- **لتحميل أحدث إصدار:** راجع قسم [Releases](https://github.com/nawrasmahdi8/abughuraibschool-releases/releases/latest).
+- **ملاحظة:** هذا المستودع لا يحتوي على أي كود مصدري؛ الكود المصدري محفوظ في مستودع خاص.
